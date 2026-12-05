@@ -25,6 +25,27 @@ Copyright (c) 2026 shijianliequan. All rights reserved.
    模板售卖。
 
 ================================
+作者自身的权利
+================================
+1. 本作品的著作权人（即作者本人）不受上文「禁止」条款约束 —— 作者保留在
+   全球任何平台（包括但不限于 Steam、itch.io、App Store、Google Play、
+   主机平台）以任何形式商业发行本作品及其后续版本的权利，无需另行取得
+   任何人许可。
+2. 上文「禁止」条款仅约束作者以外的第三方。
+3. 作者后续将本作品转为闭源、下架或更换发行渠道，不影响已发布版本按本文件
+   已经授予的许可（个人游玩、直播、评测）。
+
+================================
+贡献与授权
+================================
+1. 向本作品提交代码、文案、数值、美术或其他内容（包括 Pull Request、
+   以及在 Issue 中附带的补丁）即视为：提交者授予作者一项永久、全球范围、
+   免费、可再许可（sublicensable）的权利，允许作者在包括商业发行在内的
+   任何场景使用、修改、合并与分发该部分内容，且无需向提交者支付报酬。
+2. 提交者应保证其提交的内容为原创或已获得充分授权，不侵犯第三方权利。
+3. 若不同意上述条款，请勿提交；已提交的内容，作者有权移除或不再采用。
+
+================================
 免责声明
 ================================
 本作品按「现状」提供，不附带任何明示或暗示的担保。因使用本作品产生的任何
@@ -41,3 +62,14 @@ This work is licensed under an "All Rights Reserved" license.
 Personal play, streaming and reviews are permitted. Redistribution,
 mirroring, commercial use, and derivative works require prior written
 permission from the author.
+
+The copyright holder (the author) is not bound by the restrictions above and
+retains the exclusive right to distribute this work commercially on any
+platform, including but not limited to Steam, itch.io, the App Store and
+Google Play.
+
+By submitting code, text, numbers, art or any other content to this project
+(including pull requests and patches attached to issues), you grant the author
+a perpetual, worldwide, royalty-free, sublicensable licence to use, modify,
+merge and distribute that content for any purpose, including commercial
+release.
